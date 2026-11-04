@@ -1,0 +1,7 @@
+K8s
+---------
+kube api server - horizontal scalable - master nodes
+etcd - distributed key value store
+Split brain  - when one of master node down  - quoram affected
+Kubelet - connects to (CRI - Image and container service)
+
